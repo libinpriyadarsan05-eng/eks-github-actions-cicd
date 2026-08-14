@@ -35,8 +35,4 @@ Built iteratively: local Kubernetes (kind) first, then EKS.
 
 In active development.
 
-## Author
 
-**Chima Ojini** - Data Engineer | Boston, MA
-LinkedIn: https://www.linkedin.com/in/chima-ojini
-Portfolio: https://charlesojini.github.io/my-portfolio
